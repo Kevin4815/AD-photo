@@ -39,14 +39,14 @@ export default function HomePage() {
         </div>
         <div className="relative z-10 text-center text-white px-4">
           <h1 className="text-6xl md:text-8xl font-serif mb-6 text-balance">Capturer l'Essence</h1>
-          <p className="text-xl md:text-2xl mb-8 text-muted-foreground max-w-2xl mx-auto text-balance">
+          <p className="text-xl md:text-2xl mb-8 text-muted-foreground max-w-2xl mx-auto text-white">
             Photographe professionnel spécialisé en portraits et événements
           </p>
           <Button
             size="lg"
             variant="outline"
             asChild
-            className="bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white hover:text-foreground"
+            className="bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white hover:text-foreground rounded"
           >
             <Link href="/portfolio">Découvrir mon travail</Link>
           </Button>
